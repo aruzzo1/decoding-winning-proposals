@@ -1,0 +1,112 @@
+{
+  "n_documents": 48,
+  "n_features": 15,
+  "pca_explained_variance_ratio": [
+    0.183,
+    0.127,
+    0.108,
+    0.107,
+    0.091
+  ],
+  "pca_cumulative_3": 0.418,
+  "silhouette_by_k": {
+    "2": 0.116,
+    "3": 0.114,
+    "4": 0.105,
+    "5": 0.097,
+    "6": 0.116
+  },
+  "selected_k": 2,
+  "cluster_sizes": {
+    "0": 29,
+    "1": 19
+  },
+  "ward_agreement_ari": 0.374,
+  "bootstrap_stability": {
+    "mean_ari": 0.39,
+    "p05_ari": -0.046,
+    "rounds": 200
+  },
+  "seed_stability_min_ari": 0.433,
+  "scaling_sensitivity_ari": 0.431,
+  "leave_one_feature_out_ari": {
+    "comp_consulting": 0.431,
+    "comp_program_mgmt": 0.688,
+    "comp_it_digital": 0.687,
+    "comp_audit_financial": 0.76,
+    "comp_emergency_risk": 1.0,
+    "theme_experience": 0.688,
+    "theme_client_quality": 0.278,
+    "theme_innovation": 0.917,
+    "theme_jurisdiction": 0.324,
+    "quantified_claims_per_100w": 1.0,
+    "log_words": 1.0,
+    "pages": 0.837,
+    "numeric_density_per_1000w": 1.0,
+    "rfp_term_coverage": 0.837,
+    "rfp_semantic_similarity": 1.0
+  },
+  "top_drivers": {
+    "0": [
+      [
+        "theme_jurisdiction",
+        0.53
+      ],
+      [
+        "theme_client_quality",
+        -0.53
+      ],
+      [
+        "rfp_term_coverage",
+        -0.42
+      ]
+    ],
+    "1": [
+      [
+        "theme_jurisdiction",
+        -0.81
+      ],
+      [
+        "theme_client_quality",
+        0.8
+      ],
+      [
+        "rfp_term_coverage",
+        0.64
+      ]
+    ]
+  },
+  "alignment_association": {
+    "high_rate_by_cluster": {
+      "0": 0.207,
+      "1": 0.211
+    },
+    "cluster_sizes": {
+      "0": 29,
+      "1": 19
+    },
+    "p_value": 1.0,
+    "test": "Fisher exact"
+  },
+  "pc1_top_loadings": {
+    "rfp_term_coverage": 0.418,
+    "pages": 0.415,
+    "theme_client_quality": 0.407,
+    "theme_jurisdiction": 0.357,
+    "log_words": 0.353
+  },
+  "pc2_top_loadings": {
+    "numeric_density_per_1000w": 0.496,
+    "comp_program_mgmt": 0.41,
+    "comp_consulting": 0.342,
+    "comp_audit_financial": 0.309,
+    "quantified_claims_per_100w": 0.289
+  },
+  "embedder": "local",
+  "feature_build": {
+    "included": 48,
+    "excluded_scanned": 3,
+    "rfp_terms": 40,
+    "criteria_chunks": 5
+  }
+}

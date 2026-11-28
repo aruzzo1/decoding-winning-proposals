@@ -1,0 +1,108 @@
+{
+  "label": "SYNTHETIC DEMONSTRATION DATA - fictional content, not a real proposal",
+  "documents": 18,
+  "chunks": 71,
+  "rfp_chunks": 3,
+  "features": [
+    "comp_consulting",
+    "comp_program_mgmt",
+    "comp_it_digital",
+    "comp_audit_financial",
+    "comp_emergency_risk",
+    "theme_experience",
+    "theme_client_quality",
+    "theme_innovation",
+    "theme_jurisdiction",
+    "quantified_claims_per_100w",
+    "log_words",
+    "pages",
+    "numeric_density_per_1000w",
+    "rfp_term_coverage",
+    "rfp_semantic_similarity"
+  ],
+  "selected_k": 4,
+  "silhouette_by_k": {
+    "2": 0.391,
+    "3": 0.585,
+    "4": 0.601,
+    "5": 0.58,
+    "6": 0.52
+  },
+  "cluster_sizes": {
+    "0": 6,
+    "1": 6,
+    "2": 4,
+    "3": 2
+  },
+  "ward_agreement_ari": 1.0,
+  "bootstrap_stability": {
+    "mean_ari": 0.831,
+    "p05_ari": 0.574,
+    "rounds": 100
+  },
+  "pca_explained_variance_ratio": [
+    0.42,
+    0.343,
+    0.151,
+    0.08,
+    0.004
+  ],
+  "top_drivers": {
+    "0": [
+      [
+        "rfp_term_coverage",
+        1.41
+      ],
+      [
+        "comp_consulting",
+        1.41
+      ],
+      [
+        "theme_experience",
+        1.41
+      ]
+    ],
+    "1": [
+      [
+        "theme_client_quality",
+        1.41
+      ],
+      [
+        "comp_audit_financial",
+        1.37
+      ],
+      [
+        "numeric_density_per_1000w",
+        -1.01
+      ]
+    ],
+    "2": [
+      [
+        "comp_it_digital",
+        1.41
+      ],
+      [
+        "theme_innovation",
+        1.41
+      ],
+      [
+        "log_words",
+        -1.31
+      ]
+    ],
+    "3": [
+      [
+        "rfp_semantic_similarity",
+        -1.53
+      ],
+      [
+        "comp_it_digital",
+        1.41
+      ],
+      [
+        "theme_innovation",
+        1.41
+      ]
+    ]
+  }
+}

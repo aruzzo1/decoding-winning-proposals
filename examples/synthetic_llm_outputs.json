@@ -1,0 +1,347 @@
+{
+  "label": "SYNTHETIC DEMONSTRATION DATA - fictional content, not a real proposal",
+  "records": [
+    {
+      "doc_id": "P01",
+      "summary": "Synthetic Firm 01 proposes process improvement services, citing 11 years and 57 projects.",
+      "past_performance": [
+        "Engagement 1 for a fictional agency (2 years)",
+        "Engagement 2 for a fictional agency (4 years)",
+        "Engagement 3 for a fictional agency (1 years)"
+      ],
+      "core_competencies": [
+        "Process improvement",
+        "Management consulting",
+        "Organizational strategy"
+      ],
+      "win_theme": "Decades of proven experience delivering management consulting for public agencies",
+      "alignment_score": "Medium",
+      "alignment_justification": "SYNTHETIC: generated label, not an evaluation.",
+      "kind": "proposal",
+      "extra": {}
+    },
+    {
+      "doc_id": "P02",
+      "summary": "Synthetic Firm 02 proposes cybersecurity assessment services, citing 10 years and 305 projects.",
+      "past_performance": [
+        "Engagement 1 for a fictional agency (4 years)",
+        "Engagement 2 for a fictional agency (6 years)",
+        "Engagement 3 for a fictional agency (2 years)"
+      ],
+      "core_competencies": [
+        "Cybersecurity assessment",
+        "IT modernization",
+        "Data analytics platforms"
+      ],
+      "win_theme": "Innovative, agile technology solutions that modernize citizen services",
+      "alignment_score": "Medium",
+      "alignment_justification": "SYNTHETIC: generated label, not an evaluation.",
+      "kind": "proposal",
+      "extra": {}
+    },
+    {
+      "doc_id": "P03",
+      "summary": "Synthetic Firm 03 proposes financial audits services, citing 21 years and 274 projects.",
+      "past_performance": [
+        "Engagement 1 for a fictional agency (8 years)",
+        "Engagement 2 for a fictional agency (5 years)",
+        "Engagement 3 for a fictional agency (2 years)"
+      ],
+      "core_competencies": [
+        "Financial audits",
+        "Budget and fiscal analysis",
+        "Internal controls review"
+      ],
+      "win_theme": "High-quality, client-focused audit services that ensure accountability",
+      "alignment_score": "High",
+      "alignment_justification": "SYNTHETIC: generated label, not an evaluation.",
+      "kind": "proposal",
+      "extra": {}
+    },
+    {
+      "doc_id": "P04",
+      "summary": "Synthetic Firm 04 proposes change management advisory services, citing 17 years and 270 projects.",
+      "past_performance": [
+        "Engagement 1 for a fictional agency (8 years)",
+        "Engagement 2 for a fictional agency (2 years)",
+        "Engagement 3 for a fictional agency (1 years)"
+      ],
+      "core_competencies": [
+        "Change management advisory",
+        "Management consulting",
+        "Organizational strategy"
+      ],
+      "win_theme": "Decades of proven experience delivering management consulting for public agencies",
+      "alignment_score": "Medium",
+      "alignment_justification": "SYNTHETIC: generated label, not an evaluation.",
+      "kind": "proposal",
+      "extra": {}
+    },
+    {
+      "doc_id": "P05",
+      "summary": "Synthetic Firm 05 proposes data analytics platforms services, citing 26 years and 386 projects.",
+      "past_performance": [
+        "Engagement 1 for a fictional agency (4 years)",
+        "Engagement 2 for a fictional agency (7 years)",
+        "Engagement 3 for a fictional agency (7 years)"
+      ],
+      "core_competencies": [
+        "Data analytics platforms",
+        "Cybersecurity assessment",
+        "Digital transformation"
+      ],
+      "win_theme": "Innovative, agile technology solutions that modernize citizen services",
+      "alignment_score": "Medium",
+      "alignment_justification": "SYNTHETIC: generated label, not an evaluation.",
+      "kind": "proposal",
+      "extra": {}
+    },
+    {
+      "doc_id": "P06",
+      "summary": "Synthetic Firm 06 proposes internal controls review services, citing 36 years and 225 projects.",
+      "past_performance": [
+        "Engagement 1 for a fictional agency (4 years)",
+        "Engagement 2 for a fictional agency (1 years)",
+        "Engagement 3 for a fictional agency (8 years)"
+      ],
+      "core_competencies": [
+        "Internal controls review",
+        "Financial audits",
+        "Budget and fiscal analysis"
+      ],
+      "win_theme": "High-quality, client-focused audit services that ensure accountability",
+      "alignment_score": "Medium",
+      "alignment_justification": "SYNTHETIC: generated label, not an evaluation.",
+      "kind": "proposal",
+      "extra": {}
+    },
+    {
+      "doc_id": "P07",
+      "summary": "Synthetic Firm 07 proposes organizational strategy services, citing 8 years and 94 projects.",
+      "past_performance": [
+        "Engagement 1 for a fictional agency (7 years)",
+        "Engagement 2 for a fictional agency (2 years)",
+        "Engagement 3 for a fictional agency (8 years)"
+      ],
+      "core_competencies": [
+        "Organizational strategy",
+        "Change management advisory",
+        "Process improvement"
+      ],
+      "win_theme": "Decades of proven experience delivering management consulting for public agencies",
+      "alignment_score": "Medium",
+      "alignment_justification": "SYNTHETIC: generated label, not an evaluation.",
+      "kind": "proposal",
+      "extra": {}
+    },
+    {
+      "doc_id": "P08",
+      "summary": "Synthetic Firm 08 proposes it modernization services, citing 21 years and 245 projects.",
+      "past_performance": [
+        "Engagement 1 for a fictional agency (1 years)",
+        "Engagement 2 for a fictional agency (2 years)",
+        "Engagement 3 for a fictional agency (4 years)"
+      ],
+      "core_competencies": [
+        "IT modernization",
+        "Cybersecurity assessment",
+        "Data analytics platforms"
+      ],
+      "win_theme": "Innovative, agile technology solutions that modernize citizen services",
+      "alignment_score": "Medium",
+      "alignment_justification": "SYNTHETIC: generated label, not an evaluation.",
+      "kind": "proposal",
+      "extra": {}
+    },
+    {
+      "doc_id": "P09",
+      "summary": "Synthetic Firm 09 proposes performance audits services, citing 30 years and 328 projects.",
+      "past_performance": [
+        "Engagement 1 for a fictional agency (6 years)",
+        "Engagement 2 for a fictional agency (5 years)",
+        "Engagement 3 for a fictional agency (8 years)"
+      ],
+      "core_competencies": [
+        "Performance audits",
+        "Budget and fiscal analysis",
+        "Internal controls review"
+      ],
+      "win_theme": "High-quality, client-focused audit services that ensure accountability",
+      "alignment_score": "Medium",
+      "alignment_justification": "SYNTHETIC: generated label, not an evaluation.",
+      "kind": "proposal",
+      "extra": {}
+    },
+    {
+      "doc_id": "P10",
+      "summary": "Synthetic Firm 10 proposes organizational strategy services, citing 21 years and 290 projects.",
+      "past_performance": [
+        "Engagement 1 for a fictional agency (4 years)",
+        "Engagement 2 for a fictional agency (4 years)",
+        "Engagement 3 for a fictional agency (4 years)"
+      ],
+      "core_competencies": [
+        "Organizational strategy",
+        "Process improvement",
+        "Management consulting"
+      ],
+      "win_theme": "Decades of proven experience delivering management consulting for public agencies",
+      "alignment_score": "Medium",
+      "alignment_justification": "SYNTHETIC: generated label, not an evaluation.",
+      "kind": "proposal",
+      "extra": {}
+    },
+    {
+      "doc_id": "P11",
+      "summary": "Synthetic Firm 11 proposes digital transformation services, citing 30 years and 394 projects.",
+      "past_performance": [
+        "Engagement 1 for a fictional agency (6 years)",
+        "Engagement 2 for a fictional agency (6 years)",
+        "Engagement 3 for a fictional agency (2 years)"
+      ],
+      "core_competencies": [
+        "Digital transformation",
+        "IT modernization",
+        "Cybersecurity assessment"
+      ],
+      "win_theme": "Innovative, agile technology solutions that modernize citizen services",
+      "alignment_score": "High",
+      "alignment_justification": "SYNTHETIC: generated label, not an evaluation.",
+      "kind": "proposal",
+      "extra": {}
+    },
+    {
+      "doc_id": "P12",
+      "summary": "Synthetic Firm 12 proposes performance audits services, citing 29 years and 124 projects.",
+      "past_performance": [
+        "Engagement 1 for a fictional agency (7 years)",
+        "Engagement 2 for a fictional agency (6 years)",
+        "Engagement 3 for a fictional agency (2 years)"
+      ],
+      "core_competencies": [
+        "Performance audits",
+        "Internal controls review",
+        "Financial audits"
+      ],
+      "win_theme": "High-quality, client-focused audit services that ensure accountability",
+      "alignment_score": "Medium",
+      "alignment_justification": "SYNTHETIC: generated label, not an evaluation.",
+      "kind": "proposal",
+      "extra": {}
+    },
+    {
+      "doc_id": "P13",
+      "summary": "Synthetic Firm 13 proposes change management advisory services, citing 13 years and 391 projects.",
+      "past_performance": [
+        "Engagement 1 for a fictional agency (8 years)",
+        "Engagement 2 for a fictional agency (6 years)",
+        "Engagement 3 for a fictional agency (3 years)"
+      ],
+      "core_competencies": [
+        "Change management advisory",
+        "Organizational strategy",
+        "Process improvement"
+      ],
+      "win_theme": "Decades of proven experience delivering management consulting for public agencies",
+      "alignment_score": "Medium",
+      "alignment_justification": "SYNTHETIC: generated label, not an evaluation.",
+      "kind": "proposal",
+      "extra": {}
+    },
+    {
+      "doc_id": "P14",
+      "summary": "Synthetic Firm 14 proposes digital transformation services, citing 14 years and 289 projects.",
+      "past_performance": [
+        "Engagement 1 for a fictional agency (6 years)",
+        "Engagement 2 for a fictional agency (8 years)",
+        "Engagement 3 for a fictional agency (9 years)"
+      ],
+      "core_competencies": [
+        "Digital transformation",
+        "IT modernization",
+        "Data analytics platforms"
+      ],
+      "win_theme": "Innovative, agile technology solutions that modernize citizen services",
+      "alignment_score": "Medium",
+      "alignment_justification": "SYNTHETIC: generated label, not an evaluation.",
+      "kind": "proposal",
+      "extra": {}
+    },
+    {
+      "doc_id": "P15",
+      "summary": "Synthetic Firm 15 proposes performance audits services, citing 40 years and 29 projects.",
+      "past_performance": [
+        "Engagement 1 for a fictional agency (2 years)",
+        "Engagement 2 for a fictional agency (9 years)",
+        "Engagement 3 for a fictional agency (1 years)"
+      ],
+      "core_competencies": [
+        "Performance audits",
+        "Budget and fiscal analysis",
+        "Financial audits"
+      ],
+      "win_theme": "High-quality, client-focused audit services that ensure accountability",
+      "alignment_score": "High",
+      "alignment_justification": "SYNTHETIC: generated label, not an evaluation.",
+      "kind": "proposal",
+      "extra": {}
+    },
+    {
+      "doc_id": "P16",
+      "summary": "Synthetic Firm 16 proposes process improvement services, citing 40 years and 251 projects.",
+      "past_performance": [
+        "Engagement 1 for a fictional agency (8 years)",
+        "Engagement 2 for a fictional agency (3 years)",
+        "Engagement 3 for a fictional agency (7 years)"
+      ],
+      "core_competencies": [
+        "Process improvement",
+        "Management consulting",
+        "Change management advisory"
+      ],
+      "win_theme": "Decades of proven experience delivering management consulting for public agencies",
+      "alignment_score": "High",
+      "alignment_justification": "SYNTHETIC: generated label, not an evaluation.",
+      "kind": "proposal",
+      "extra": {}
+    },
+    {
+      "doc_id": "P17",
+      "summary": "Synthetic Firm 17 proposes cybersecurity assessment services, citing 23 years and 239 projects.",
+      "past_performance": [
+        "Engagement 1 for a fictional agency (3 years)",
+        "Engagement 2 for a fictional agency (8 years)",
+        "Engagement 3 for a fictional agency (4 years)"
+      ],
+      "core_competencies": [
+        "Cybersecurity assessment",
+        "Digital transformation",
+        "IT modernization"
+      ],
+      "win_theme": "Innovative, agile technology solutions that modernize citizen services",
+      "alignment_score": "Medium",
+      "alignment_justification": "SYNTHETIC: generated label, not an evaluation.",
+      "kind": "proposal",
+      "extra": {}
+    },
+    {
+      "doc_id": "P18",
+      "summary": "Synthetic Firm 18 proposes financial audits services, citing 18 years and 361 projects.",
+      "past_performance": [
+        "Engagement 1 for a fictional agency (2 years)",
+        "Engagement 2 for a fictional agency (6 years)",
+        "Engagement 3 for a fictional agency (1 years)"
+      ],
+      "core_competencies": [
+        "Financial audits",
+        "Performance audits",
+        "Budget and fiscal analysis"
+      ],
+      "win_theme": "High-quality, client-focused audit services that ensure accountability",
+      "alignment_score": "Medium",
+      "alignment_justification": "SYNTHETIC: generated label, not an evaluation.",
+      "kind": "proposal",
+      "extra": {}
+    }
+  ]
+}

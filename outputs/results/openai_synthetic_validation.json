@@ -1,0 +1,108 @@
+{
+  "type": "SOFTWARE VALIDATION - not a research finding",
+  "data": "SYNTHETIC DEMONSTRATION DATA - fictional content, not a real proposal",
+  "date": "2026-11-28",
+  "models": {
+    "embedding": "text-embedding-ada-002",
+    "chat": "gpt-4o",
+    "original_chat_model": "gpt-4",
+    "note": "the original gpt-4 is retired by OpenAI (404); validation uses a current model"
+  },
+  "documents": 3,
+  "retrieved_rfp_pages": [
+    2,
+    3,
+    1
+  ],
+  "checks": {
+    "ingestion": true,
+    "retrieval_returns_criteria_page": true,
+    "llm_structured_output_valid": true,
+    "llm_rating_in_scale": true,
+    "llm_grouping_returned": true,
+    "feature_conversion": true
+  },
+  "passed": true,
+  "synthetic_llm_outputs": [
+    {
+      "doc_id": "P01",
+      "core_competencies": [
+        "Redesigning agency processes and organizational structures",
+        "Facilitating strategic planning workshops",
+        "Change management advisory"
+      ],
+      "win_theme": "Decades of proven experience delivering management consulting for public agencies.",
+      "alignment_score": "Medium"
+    },
+    {
+      "doc_id": "P02",
+      "core_competencies": [
+        "Data analytics dashboards",
+        "Cybersecurity assessments",
+        "Modernization of legacy systems"
+      ],
+      "win_theme": "Innovative, agile technology solutions that modernize citizen services.",
+      "alignment_score": "Medium"
+    },
+    {
+      "doc_id": "P03",
+      "core_competencies": [
+        "Financial statement audits",
+        "Performance audits",
+        "Evaluation of internal controls and compliance with fiscal policy"
+      ],
+      "win_theme": "High-quality, client-focused audit services that ensure accountability.",
+      "alignment_score": "Medium"
+    }
+  ],
+  "llm_groups": {
+    "themes": {
+      "Proven Experience": 1,
+      "Innovative Solutions": 1,
+      "Client-Centric Quality": 1
+    },
+    "competencies": {
+      "Organizational Development": 3,
+      "Technology and Cybersecurity": 3,
+      "Financial and Performance Audits": 3
+    }
+  },
+  "llm_derived_features": [
+    {
+      "comp_consulting": 1.0,
+      "comp_program_mgmt": 0.0,
+      "comp_it_digital": 0.0,
+      "comp_audit_financial": 0.0,
+      "comp_emergency_risk": 0.0,
+      "theme_experience": 1.0,
+      "theme_client_quality": 0.0,
+      "theme_innovation": 0.0,
+      "theme_jurisdiction": 0.0,
+      "quantified_claims_per_100w": 12.67605633802817
+    },
+    {
+      "comp_consulting": 0.0,
+      "comp_program_mgmt": 0.0,
+      "comp_it_digital": 1.0,
+      "comp_audit_financial": 0.0,
+      "comp_emergency_risk": 0.0,
+      "theme_experience": 0.0,
+      "theme_client_quality": 0.0,
+      "theme_innovation": 1.0,
+      "theme_jurisdiction": 0.0,
+      "quantified_claims_per_100w": 8.51063829787234
+    },
+    {
+      "comp_consulting": 0.0,
+      "comp_program_mgmt": 0.0,
+      "comp_it_digital": 0.0,
+      "comp_audit_financial": 1.0,
+      "comp_emergency_risk": 0.0,
+      "theme_experience": 0.0,
+      "theme_client_quality": 1.0,
+      "theme_innovation": 0.0,
+      "theme_jurisdiction": 0.0,
+      "quantified_claims_per_100w": 6.896551724137931
+    }
+  ]
+}

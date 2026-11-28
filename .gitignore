@@ -1,0 +1,56 @@
+# --- PRIVATE source material: never committed ---------------------------------------------------
+# Original proposal/RFP corpus, extracted text, recovered LLM outputs, embeddings and private
+# feature tables all live under data/private/ or are matched below.
+data/private/
+data/raw/
+*.zip
+*.pdf
+*.docx
+*.doc
+*.xlsx
+*.xls
+*.pptx
+
+# Vector stores, embeddings and caches (may encode proposal text)
+chroma/
+*_db/
+*.sqlite3
+*.parquet
+*.npy
+*.npz
+*.pkl
+*.pickle
+outputs/private/
+outputs/cache/
+
+# --- Secrets and local configuration -------------------------------------------------------------
+.env
+.env.*
+!.env.example
+config.json
+secrets*
+*.key
+*.pem
+*.token
+
+# --- Python / tooling ----------------------------------------------------------------------------
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# --- Editor / OS ---------------------------------------------------------------------------------
+.vscode/
+.idea/
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+desktop.ini

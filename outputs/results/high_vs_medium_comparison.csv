@@ -1,0 +1,16 @@
+feature,mean_group,mean_rest,rank_biserial,p_value,q_value
+log_words,9.3805,9.107,0.5316,0.0107,0.161
+comp_it_digital,0.2333,0.0877,0.3789,0.0225,0.1686
+pages,29.4,28.3684,0.4053,0.051,0.2548
+numeric_density_per_1000w,29.3415,33.3332,-0.2632,0.2089,0.713
+theme_innovation,0.2,0.0789,0.1211,0.2804,0.713
+rfp_semantic_similarity,0.5874,0.6106,-0.2053,0.3284,0.713
+comp_audit_financial,0.0333,0.1053,-0.1447,0.3327,0.713
+comp_emergency_risk,0.1,0.0614,0.1158,0.4379,0.7394
+theme_jurisdiction,0.5,0.3684,0.1316,0.4629,0.7394
+rfp_term_coverage,0.7425,0.7362,0.1368,0.5124,0.7394
+theme_experience,0.9,0.8158,0.0842,0.5422,0.7394
+quantified_claims_per_100w,3.9955,2.0226,0.1079,0.6105,0.7631
+comp_program_mgmt,0.2,0.1842,0.0316,0.8713,0.9891
+theme_client_quality,0.3,0.3158,-0.0158,0.937,0.9891
+comp_consulting,0.5667,0.5614,-0.0053,0.9891,0.9891

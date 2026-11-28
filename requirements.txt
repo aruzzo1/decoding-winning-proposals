@@ -1,0 +1,30 @@
+# Runtime and test requirements for Decoding Winning Proposals (Python 3.12).
+# The original Colab notebook (2025) did not pin versions; these lower bounds are the versions this reconstruction
+# was tested with.
+
+# PDF text (pypdf: the engine behind LangChain's PyPDFLoader used originally); PyMuPDF writes synthetic demo PDFs
+pypdf>=6.0
+pymupdf>=1.26
+
+# Chunking: the same CharacterTextSplitter the original used, without the rest of LangChain
+langchain-text-splitters>=0.3
+
+# Vector store (also provides the local all-MiniLM-L6-v2 embedder)
+chromadb>=1.0
+
+# OpenAI: original embeddings and GPT-4 analysis (optional at run time; needs OPENAI_API_KEY)
+openai>=1.50
+python-dotenv>=1.0
+
+# Quantitative analysis and figures
+numpy>=2.0
+pandas>=2.2
+scikit-learn>=1.5
+scipy>=1.13
+matplotlib>=3.9
+
+# Notebook execution and tests
+ipykernel>=6.29
+nbclient>=0.10
+nbformat>=5.10
+pytest>=8.3

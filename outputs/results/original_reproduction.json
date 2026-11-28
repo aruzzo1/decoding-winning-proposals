@@ -1,0 +1,99 @@
+{
+  "documents": {
+    "supporting": 3,
+    "proposal": 51
+  },
+  "chunks_all_documents": 1355,
+  "pages_all_documents": 1527,
+  "rfp_chunks": 152,
+  "alignment_score_distribution": {
+    "Medium": 44,
+    "High": 10
+  },
+  "alignment_by_document_kind": {
+    "supporting:Medium": 3,
+    "proposal:Medium": 41,
+    "proposal:High": 10
+  },
+  "competency_table": {
+    "Management Consulting": {
+      "High": 12,
+      "Medium": 63,
+      "Low": 0
+    },
+    "Other": {
+      "High": 7,
+      "Medium": 28,
+      "Low": 0
+    },
+    "Project and Program Management": {
+      "High": 5,
+      "Medium": 19,
+      "Low": 0
+    },
+    "IT and Digital Services": {
+      "High": 4,
+      "Medium": 20,
+      "Low": 0
+    },
+    "Emergency and Risk Management": {
+      "High": 2,
+      "Medium": 1,
+      "Low": 0
+    }
+  },
+  "theme_table": {
+    "Experience and Expertise": {
+      "High": 9,
+      "Medium": 34,
+      "Low": 0
+    },
+    "Other": {
+      "High": 1,
+      "Medium": 6,
+      "Low": 0
+    },
+    "Quality and Client Satisfaction": {
+      "High": 0,
+      "Medium": 4,
+      "Low": 0
+    }
+  },
+  "llm_theme_groups": {
+    "Extensive Experience & Proven Track Record": 22,
+    "Deep Understanding & Commitment to [issuing jurisdiction]": 8,
+    "High-Quality & Client-Focused Services": 14,
+    "Specialized Expertise & Innovative Approach": 9
+  },
+  "llm_competency_groups": {
+    "Management Consulting and Strategy": 37,
+    "Audit and Financial Services": 9,
+    "Project and Program Management": 15,
+    "IT and Digital Services": 10,
+    "Emergency and Disaster Management": 7
+  },
+  "llm_theme_group_coverage": {
+    "inputs": 54,
+    "assigned": 53,
+    "coverage": 0.981
+  },
+  "llm_competency_group_coverage": {
+    "inputs": 161,
+    "assigned": 78,
+    "coverage": 0.484
+  },
+  "schema_report": {
+    "records": 54,
+    "past_performance_not_3": 4,
+    "core_competencies_not_3": 2,
+    "non_proposals_scored": 3,
+    "low_scores": 0
+  },
+  "keyword_map_audit": {
+    "competencies": 161,
+    "classified_it": 24,
+    "it_via_audit_keyword": 7,
+    "it_via_substring_only": 9
+  },
+  "scanned_documents": 3
+}

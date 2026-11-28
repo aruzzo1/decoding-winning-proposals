@@ -63,7 +63,7 @@ flowchart TD
 |---|---|---|
 | `scripts/run_demo.py` | Synthetic | `outputs/figures/synthetic_*.png`, `outputs/results/synthetic_demo.json`, `examples/synthetic_llm_outputs.json` |
 | `scripts/ingest_corpus.py` | Private or `--synthetic` | Private Chroma index; prints aggregate counts |
-| `scripts/analyze_proposals.py` | Private | `data/private/*` (private); aggregate `outputs/results/*.json`, `outputs/figures/*.png` |
+| `scripts/analyze_proposals.py` | Private | `data/private/*` (private); aggregate `outputs/results/*.json`, `outputs/figures/*.png` (including the reproduced GPT-4 cluster charts) |
 
 ## Data boundary
 

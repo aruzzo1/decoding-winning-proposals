@@ -167,11 +167,22 @@ LLM-'High' from LLM-'Medium' proposals?"*
 * GPT-4 rated **10 documents High, 44 Medium, 0 Low** (including the 3 supporting documents, all rated Medium).
 * **Qualitative commonalities:** 43 of 54 win themes fall in the original "Experience and Expertise" category, and
   management consulting is by far the most common competency category (75 of 161 competencies).
-* GPT-4's own theme groups: *Extensive Experience & Proven Track Record* 22, *Deep Understanding & Commitment to
-  [issuing jurisdiction]* 8, *High-Quality & Client-Focused Services* 14, *Specialized Expertise & Innovative
-  Approach* 9.
+* **GPT-4 clusters by win theme** (LLM-generated grouping): *Extensive Experience & Proven Track Record* 22,
+  *High-Quality & Client-Focused Services* 14, *Specialized Expertise & Innovative Approach* 9, *Deep Understanding &
+  Commitment to [issuing jurisdiction]* 8. GPT-4 assigned 53 of 54 win themes.
+* **GPT-4 clusters by core competency** (LLM-generated grouping): *Management Consulting and Strategy* 37, *Project and
+  Program Management* 15, *IT and Digital Services* 10, *Audit and Financial Services* 9, *Emergency and Disaster
+  Management* 7. GPT-4 assigned only **78 of 161** competencies; the original chart did not show that the rest were
+  dropped, and the reproduced chart states it.
 
-![Original Analysis — Reproduced](outputs/figures/original_score_tables.png)
+These charts restate what GPT-4 grouped; they are descriptive, not statistical clusters, and they echo the
+commonality seen in the keyword tables: experience-led positioning and management-consulting offers dominate.
+
+| GPT-4 clusters by win theme | GPT-4 clusters by core competency |
+|---|---|
+| ![Win-theme clusters](outputs/figures/original_llm_theme_groups.png) | ![Core-competency clusters](outputs/figures/original_llm_competency_groups.png) |
+
+![Original Analysis — Reproduced: keyword categories](outputs/figures/original_score_tables.png)
 
 ### Quantitative Extension — real corpus (48 proposals, 15 features)
 
@@ -231,7 +242,7 @@ reproducibility analysis):
 * **B. Quantitative stage:** PCA variance, silhouette, stability, sensitivity, multiple-testing correction, and the
   synthetic control.
 * **C. Reproducibility and software validation:** exact reproduction of the original counts, outputs and tables;
-  fixed seeds; 39 tests; a live OpenAI end-to-end check on synthetic data only.
+  fixed seeds; 40 tests; a live OpenAI end-to-end check on synthetic data only.
 
 [`docs/methodology.md`](docs/methodology.md) lists ten issues identified during reproducibility reconstruction (for
 example, the "500-character" chunks were effectively whole pages, and the RFP summary saw about 540 characters of the
@@ -244,7 +255,7 @@ solicitation itself).
   prompts); extension code labelled separately.
 * De-identification by design: anonymous IDs, customer-specific terms kept in a git-ignored private file, a
   name-scanning check, and tests that private paths are git-ignored.
-* Deterministic preprocessing, fixed seeds, `ruff` lint and format, 39 tests (one runs only with the private corpus).
+* Deterministic preprocessing, fixed seeds, `ruff` lint and format, 40 tests (one runs only with the private corpus).
 * `OPENAI_API_KEY` only from a git-ignored `.env`; historical proposals are never re-sent to an API.
 * Live software validation (`scripts/validate_openai_synthetic.py`, synthetic data only): ingestion, OpenAI
   embeddings, retrieval, GPT structured output, schema validation and feature conversion all PASS
@@ -300,7 +311,7 @@ In VS Code, open the project folder; `.vscode/settings.json` selects `.venv` for
 │   ├── visualization.py, synthetic.py, privacy.py, pipeline.py
 ├── scripts/            ingest_corpus.py, analyze_proposals.py, run_demo.py, validate_openai_synthetic.py
 ├── notebooks/          decoding_winning_proposals.ipynb
-├── tests/              39 tests
+├── tests/              40 tests
 ├── docs/               research_question, methodology, feature_dictionary, evaluation, architecture, project_background
 ├── examples/           synthetic_llm_outputs.json (SYNTHETIC)
 ├── outputs/            figures/ and results/ (aggregate only)

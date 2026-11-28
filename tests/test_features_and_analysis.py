@@ -120,3 +120,16 @@ def test_qualitative_stage_checks() -> None:
     audit = keyword_map_audit(RECORDS)
     assert audit["it_via_audit_keyword"] == 1 and audit["it_via_substring_only"] == 1
     assert parse_group_counts("Name A | 22 proposals\nName B & C |  8 proposals") == {"Name A": 22, "Name B & C": 8}
+
+
+def test_llm_group_chart_states_coverage(tmp_path) -> None:
+    from proposal_analytics import visualization as viz
+
+    path = viz.llm_group_counts(
+        {"Group A": 5, "Group B": 2},
+        {"inputs": 10, "assigned": 7, "coverage": 0.7},
+        "competencies",
+        tmp_path / "groups.png",
+        "Test chart",
+    )
+    assert path.is_file() and path.stat().st_size > 5000

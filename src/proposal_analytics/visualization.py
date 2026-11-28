@@ -42,6 +42,30 @@ def score_tables(competency: pd.DataFrame, theme: pd.DataFrame, path: Path, titl
     return _save(fig, path)
 
 
+def llm_group_counts(
+    counts: dict[str, int], coverage: dict[str, float], unit: str, path: Path, title: str, colour: str = BLUE
+) -> Path:
+    """Horizontal bars of the original GPT-4 grouping, annotated with how many inputs the model assigned."""
+    items = sorted(counts.items(), key=lambda kv: kv[1])
+    fig, ax = plt.subplots(figsize=(8.5, 0.55 * len(items) + 1.9))
+    bars = ax.barh([k for k, _ in items], [v for _, v in items], color=colour)
+    for bar, (_, v) in zip(bars, items, strict=True):
+        ax.text(bar.get_width() + 0.3, bar.get_y() + bar.get_height() / 2, str(v), va="center", fontsize=9)
+    ax.set_xlabel(f"Number of {unit} (as assigned by GPT-4)")
+    _style(ax)
+    note = (
+        f"GPT-4 assigned {coverage['assigned']} of {coverage['inputs']} {unit} "
+        f"({coverage['coverage']:.0%}); unassigned inputs are not shown. LLM-generated grouping."
+    )
+    fig.suptitle(title, x=0.01, ha="left", fontsize=11)
+    fig.text(0.01, 0.01, note, fontsize=8, color=GREY)
+    fig.tight_layout(rect=(0, 0.05, 1, 0.95))
+    path.parent.mkdir(parents=True, exist_ok=True)
+    fig.savefig(path, dpi=150)
+    plt.close(fig)
+    return path
+
+
 def pca_scatter(
     scores: pd.DataFrame, labels: np.ndarray, high: np.ndarray, evr: list[float], path: Path, title: str
 ) -> Path:

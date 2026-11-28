@@ -129,6 +129,23 @@ def main() -> int:
         FIGURE_DIR / "original_score_tables.png",
         "Original Analysis - Reproduced: keyword categories vs GPT-4 rating (LLM judgement)",
     )
+    if original["llm_theme_groups"]:
+        viz.llm_group_counts(
+            original["llm_theme_groups"],
+            original["llm_theme_group_coverage"],
+            "win themes",
+            FIGURE_DIR / "original_llm_theme_groups.png",
+            "Original Analysis - Reproduced: GPT-4 clusters by win theme",
+        )
+    if original["llm_competency_groups"]:
+        viz.llm_group_counts(
+            original["llm_competency_groups"],
+            original["llm_competency_group_coverage"],
+            "core competencies",
+            FIGURE_DIR / "original_llm_competency_groups.png",
+            "Original Analysis - Reproduced: GPT-4 clusters by core competency",
+            colour=viz.ORANGE,
+        )
 
     # --- EXTENSION: quantitative features, PCA, clustering ----------------------------------------------------------
     features, info = build_features(corpus, records, embedder, settings)

@@ -22,7 +22,7 @@
 | Retrieval | One fixed query, "What are the RFP's evaluation criteria?", k = 5, against the RFP database. The proposal database was never queried. |
 | Quantitative stage | Keyword maps assigning each competency and win theme to a category; contingency tables of category x rating; bar charts of LLM group sizes. |
 | Not implemented | Numerical feature engineering, embedding similarity, PCA, K-means, silhouette analysis, statistical cluster validation, topic modelling and statistical tests. These appear only in the notebook's planning notes; they were not performed. |
-| Original results | Ratings: 10 High, 44 Medium, 0 Low. Competency table: Management Consulting 12/63, Other 7/28, Project and Program Management 5/19, IT and Digital Services 4/20, Emergency and Risk Management 2/1 (High/Medium). Win-theme table: Experience and Expertise 9/34, Other 1/6, Quality and Client Satisfaction 0/4. LLM theme groups 22/8/14/9; LLM competency groups 37/9/15/10/7. |
+| Original results | Ratings: 10 High, 44 Medium, 0 Low. Competency table: Management Consulting 12/63, Other 7/28, Project and Program Management 5/19, IT and Digital Services 4/20, Emergency and Risk Management 2/1 (High/Medium). Win-theme table: Experience and Expertise 9/34, Other 1/6, Quality and Client Satisfaction 0/4. LLM theme groups 22/8/14/9; LLM competency groups 37/9/15/10/7 (shown as two bar charts, reproduced in `outputs/figures/original_llm_*_groups.png`). |
 
 ## 3. Issues identified during reproducibility reconstruction
 

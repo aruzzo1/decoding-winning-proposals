@@ -6,8 +6,8 @@ No historical proposal or RFP is used or sent anywhere. The result is a software
 
 Needs OPENAI_API_KEY in the git-ignored .env (never printed or logged). Cost: a few cents.
 
-The original used ``gpt-4``, which OpenAI has since retired (requests return 404). The validation therefore uses
-``gpt-4o`` by default, the model the original notebook's own connectivity check called. This affects only this
+The historical analysis used ``gpt-4``, which OpenAI has since retired for this workflow (requests return 404). New
+runs use the current default, ``gpt-4o`` (override with OPENAI_CHAT_MODEL or --chat-model). This affects only this
 software check; the historical results are reproduced from the recovered original GPT-4 outputs.
 
     python scripts/validate_openai_synthetic.py
@@ -22,7 +22,7 @@ import json
 import logging
 import sys
 
-from proposal_analytics.config import RESULTS_DIR, SYNTHETIC_DIR, Settings
+from proposal_analytics.config import HISTORICAL_CHAT_MODEL, RESULTS_DIR, SYNTHETIC_DIR, Settings
 from proposal_analytics.document_loader import discover_documents
 from proposal_analytics.embeddings import OpenAIEmbedder, openai_available
 from proposal_analytics.feature_engineering import llm_derived_features
@@ -38,7 +38,7 @@ N_DOCUMENTS = 3
 def main() -> int:
     """Entry point."""
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--chat-model", default="gpt-4o", help="chat model for the validation (default gpt-4o)")
+    parser.add_argument("--chat-model", default=None, help="chat model (default: OPENAI_CHAT_MODEL or gpt-4o)")
     args = parser.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)-7s %(message)s", datefmt="%H:%M:%S")
     for noisy in ("httpx", "httpcore", "openai", "chromadb"):
@@ -50,7 +50,8 @@ def main() -> int:
     proposal_paths, rfp_path, _ = make_synthetic_corpus(SYNTHETIC_DIR / "openai_check", n=N_DOCUMENTS)
     docs = discover_documents(proposal_paths[0].parent)
     embedder = OpenAIEmbedder(settings.embedding_model)
-    llm = OpenAIChat(args.chat_model)
+    chat_model = args.chat_model or settings.chat_model
+    llm = OpenAIChat(chat_model)
 
     checks: dict[str, bool] = {}
     corpus = index_corpus(docs, [rfp_path], embedder, settings)
@@ -70,8 +71,8 @@ def main() -> int:
         "date": dt.date.today().isoformat(),
         "models": {
             "embedding": settings.embedding_model,
-            "chat": args.chat_model,
-            "original_chat_model": settings.chat_model,
+            "chat": chat_model,
+            "historical_chat_model": HISTORICAL_CHAT_MODEL,
             "note": "the original gpt-4 is retired by OpenAI (404); validation uses a current model",
         },
         "documents": N_DOCUMENTS,

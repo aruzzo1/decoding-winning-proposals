@@ -65,7 +65,7 @@ when such structure was present.
 | Deterministic preprocessing | Text extraction, chunking, features: deterministic |
 | Random seeds | K-means seed 42 with 20 initialisations; bootstrap generator seed 42; PCA full SVD |
 | Embeddings | Local MiniLM model, deterministic on a given machine; OpenAI embeddings selectable |
-| Test coverage | 38 tests, including one that runs only when the private corpus is present |
+| Test coverage | 39 tests, including one that runs only when the private corpus is present |
 | LLM stages | Code paths tested with a scripted fake model. The historical corpus is not re-run. A live OpenAI end-to-end check runs on synthetic data only (`scripts/validate_openai_synthetic.py`; result in `outputs/results/openai_synthetic_validation.json`). This is a software validation, not a research finding. Run with `gpt-4o` because the original `gpt-4` is retired (404); all six checks (ingestion, retrieval of the criteria page, schema-valid structured output, rating scale, grouping, feature conversion) PASS. |
 
 ## Not evaluated

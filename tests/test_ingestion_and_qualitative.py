@@ -137,3 +137,13 @@ def test_recovery_parser_unwraps_text_and_lists() -> None:
     assert records[0].doc_id == "P01" and records[0].alignment_score == "High"
     with pytest.raises(KeyError):
         recover_records(PRINTED, {})
+
+
+def test_model_provenance_and_override(monkeypatch) -> None:
+    from proposal_analytics.config import DEFAULT_CHAT_MODEL, HISTORICAL_CHAT_MODEL, Settings
+
+    assert HISTORICAL_CHAT_MODEL == "gpt-4" and DEFAULT_CHAT_MODEL == "gpt-4o"
+    monkeypatch.delenv("OPENAI_CHAT_MODEL", raising=False)
+    assert Settings().chat_model == "gpt-4o"
+    monkeypatch.setenv("OPENAI_CHAT_MODEL", "gpt-4o-mini")
+    assert Settings().chat_model == "gpt-4o-mini"

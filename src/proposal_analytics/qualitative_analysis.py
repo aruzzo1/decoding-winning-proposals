@@ -1,6 +1,6 @@
 """LLM-based qualitative analysis: the original six prompts, verbatim, and schema validation of their outputs.
 
-Original stages (all ``gpt-4``):
+Original stages (historical model ``gpt-4``; new runs default to ``gpt-4o``, see ``config.DEFAULT_CHAT_MODEL``):
 
 1. :data:`METADATA_PROMPT` (temperature 0.3): from the first 10,000 characters of each PDF, extract a summary, top-3
    past performances, top-3 core competencies and a main win theme, as strict JSON.
@@ -21,7 +21,7 @@ import re
 from dataclasses import asdict, dataclass, field
 from typing import Any, Protocol
 
-from proposal_analytics.config import SCORE_LEVELS
+from proposal_analytics.config import DEFAULT_CHAT_MODEL, SCORE_LEVELS
 
 METADATA_PROMPT = """
 You are an expert government proposal analyst. Given the following proposal text, extract the following metadata:
@@ -158,9 +158,12 @@ class ChatModel(Protocol):
 
 
 class OpenAIChat:
-    """OpenAI chat completion, one user message per call (as LangChain's ``LLMChain.run`` sent)."""
+    """OpenAI chat completion, one user message per call (as LangChain's ``LLMChain.run`` sent).
 
-    def __init__(self, model: str = "gpt-4") -> None:
+    ``model`` defaults to the current runnable default (``gpt-4o``); the historical analysis used ``gpt-4``.
+    """
+
+    def __init__(self, model: str = DEFAULT_CHAT_MODEL) -> None:
         from proposal_analytics.embeddings import openai_client
 
         self.model, self._client = model, openai_client()

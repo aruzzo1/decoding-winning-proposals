@@ -26,6 +26,12 @@ RESULTS_DIR = OUTPUT_DIR / "results"
 
 SCORE_LEVELS: tuple[str, ...] = ("High", "Medium", "Low")
 
+#: Model provenance. The ORIGINAL historical analysis (2025) used ``gpt-4``; its outputs are reproduced from the
+#: recovered results, not re-run. OpenAI has since retired ``gpt-4`` for this workflow, so new or live runs default
+#: to ``gpt-4o`` (the model the original notebook's own connectivity check called). Override with OPENAI_CHAT_MODEL.
+HISTORICAL_CHAT_MODEL = "gpt-4"
+DEFAULT_CHAT_MODEL = "gpt-4o"
+
 
 @dataclass(frozen=True)
 class Settings:
@@ -41,8 +47,10 @@ class Settings:
     # Retrieval of RFP evaluation criteria: one fixed query, k=5 (original).
     criteria_query: str = "What are the RFP's evaluation criteria?"
     criteria_k: int = 5
-    # Models (original: gpt-4 at temperature 0.3 for extraction, grouping and scoring; 0.5 for the RFP summary).
-    chat_model: str = field(default_factory=lambda: os.getenv("OPENAI_CHAT_MODEL", "gpt-4"))
+    # Models. Historical analysis: HISTORICAL_CHAT_MODEL (gpt-4) at temperature 0.3 for extraction, grouping and
+    # scoring, 0.5 for the RFP summary. New/live runs: DEFAULT_CHAT_MODEL (gpt-4o) unless OPENAI_CHAT_MODEL is set;
+    # the prompts and temperatures are unchanged.
+    chat_model: str = field(default_factory=lambda: os.getenv("OPENAI_CHAT_MODEL", DEFAULT_CHAT_MODEL))
     embedding_model: str = field(default_factory=lambda: os.getenv("OPENAI_EMBEDDING_MODEL", "text-embedding-ada-002"))
     temperature: float = 0.3
     rfp_summary_temperature: float = 0.5

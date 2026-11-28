@@ -114,6 +114,14 @@ Bidders appear only as anonymous IDs; the issuing jurisdiction and agency are no
 
 The ratings and all extracted characteristics are **LLM-generated judgements**, not evaluator scores.
 
+**Models.**
+
+| | Model | Notes |
+|---|---|---|
+| Historical analysis (2025, all original results) | `gpt-4` | Outputs recovered exactly; not re-run. `gpt-4` has since been retired for this workflow. |
+| Current default for new, reproducibility and demo runs | `gpt-4o` | Same prompts and temperatures; override with `OPENAI_CHAT_MODEL` in `.env`. Outputs from a different model are new results, not reproductions. |
+| Embeddings | `text-embedding-ada-002` (OpenAI) or local `all-MiniLM-L6-v2` | Override with `OPENAI_EMBEDDING_MODEL`. |
+
 ## From Qualitative Evidence to Quantitative Features
 
 **Quantitative Extension.**
@@ -223,7 +231,7 @@ reproducibility analysis):
 * **B. Quantitative stage:** PCA variance, silhouette, stability, sensitivity, multiple-testing correction, and the
   synthetic control.
 * **C. Reproducibility and software validation:** exact reproduction of the original counts, outputs and tables;
-  fixed seeds; 38 tests; a live OpenAI end-to-end check on synthetic data only.
+  fixed seeds; 39 tests; a live OpenAI end-to-end check on synthetic data only.
 
 [`docs/methodology.md`](docs/methodology.md) lists ten issues identified during reproducibility reconstruction (for
 example, the "500-character" chunks were effectively whole pages, and the RFP summary saw about 540 characters of the
@@ -236,7 +244,7 @@ solicitation itself).
   prompts); extension code labelled separately.
 * De-identification by design: anonymous IDs, customer-specific terms kept in a git-ignored private file, a
   name-scanning check, and tests that private paths are git-ignored.
-* Deterministic preprocessing, fixed seeds, `ruff` lint and format, 38 tests (one runs only with the private corpus).
+* Deterministic preprocessing, fixed seeds, `ruff` lint and format, 39 tests (one runs only with the private corpus).
 * `OPENAI_API_KEY` only from a git-ignored `.env`; historical proposals are never re-sent to an API.
 * Live software validation (`scripts/validate_openai_synthetic.py`, synthetic data only): ingestion, OpenAI
   embeddings, retrieval, GPT structured output, schema validation and feature conversion all PASS
@@ -292,7 +300,7 @@ In VS Code, open the project folder; `.vscode/settings.json` selects `.venv` for
 │   ├── visualization.py, synthetic.py, privacy.py, pipeline.py
 ├── scripts/            ingest_corpus.py, analyze_proposals.py, run_demo.py, validate_openai_synthetic.py
 ├── notebooks/          decoding_winning_proposals.ipynb
-├── tests/              38 tests
+├── tests/              39 tests
 ├── docs/               research_question, methodology, feature_dictionary, evaluation, architecture, project_background
 ├── examples/           synthetic_llm_outputs.json (SYNTHETIC)
 ├── outputs/            figures/ and results/ (aggregate only)
@@ -308,8 +316,8 @@ In VS Code, open the project folder; `.vscode/settings.json` selects `.venv` for
 * **Keyword-based categories** are coarse, even after correction.
 * **Three scanned proposals** lack a text layer and were excluded from the extension.
 * **Non-deterministic, retired LLM:** the historical analysis is reproduced from recovered outputs, not re-run.
-  OpenAI has since retired `gpt-4` (requests now return 404), so the original analysis could not be re-run with its
-  original model in any case; the live software validation uses `gpt-4o`.
+  OpenAI has since retired `gpt-4` for this workflow (requests now return 404), so it could not be re-run with its
+  original model in any case.
 
 ## Future Work
 

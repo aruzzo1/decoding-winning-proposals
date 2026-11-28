@@ -57,9 +57,12 @@ version in the extension.
 | Keyword maps and tables | `ORIGINAL_*_MAP`, `original_competency_table`, `original_theme_table` | Tables reproduce exactly |
 
 The original GPT-4 calls were **not** re-run: they cost money, GPT-4 outputs vary between runs, and the original
-outputs could be recovered exactly. OpenAI has since retired `gpt-4` (requests now return 404), so an identical re-run
-is no longer possible; `--rerun-llm` would need a current model via `OPENAI_CHAT_MODEL` and would produce new,
-different outputs.
+outputs could be recovered exactly. OpenAI has since retired `gpt-4` for this workflow (requests now return 404), so
+an identical re-run is no longer possible.
+
+**Model provenance.** Historical model: `gpt-4` (all original results). Current default for new, reproducibility
+and demo runs: `gpt-4o`, set in `config.DEFAULT_CHAT_MODEL` and overridable with `OPENAI_CHAT_MODEL`. The prompts
+and temperatures are unchanged; outputs from a different model are new results, not reproductions.
 
 ## 5. Qualitative analysis: how documents become characteristics
 

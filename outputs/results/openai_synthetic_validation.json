@@ -5,7 +5,7 @@
   "models": {
     "embedding": "text-embedding-ada-002",
     "chat": "gpt-4o",
-    "original_chat_model": "gpt-4",
+    "historical_chat_model": "gpt-4",
     "note": "the original gpt-4 is retired by OpenAI (404); validation uses a current model"
   },
   "documents": 3,
@@ -27,9 +27,9 @@
     {
       "doc_id": "P01",
       "core_competencies": [
-        "Redesigning agency processes and organizational structures",
-        "Facilitating strategic planning workshops",
-        "Change management advisory"
+        "Management consulting for public agencies.",
+        "Change management advisory to build stakeholder buy-in.",
+        "Strategic planning workshops facilitation."
       ],
       "win_theme": "Decades of proven experience delivering management consulting for public agencies.",
       "alignment_score": "Medium"
@@ -37,9 +37,9 @@
     {
       "doc_id": "P02",
       "core_competencies": [
-        "Data analytics dashboards",
-        "Cybersecurity assessments",
-        "Modernization of legacy systems"
+        "Data analytics dashboards for real-time insights.",
+        "Cybersecurity assessments for data protection.",
+        "Modernizing legacy systems with cloud and agile delivery."
       ],
       "win_theme": "Innovative, agile technology solutions that modernize citizen services.",
       "alignment_score": "Medium"
@@ -57,13 +57,13 @@
   ],
   "llm_groups": {
     "themes": {
-      "Proven Experience": 1,
+      "Proven Expertise": 1,
       "Innovative Solutions": 1,
       "Client-Centric Quality": 1
     },
     "competencies": {
-      "Organizational Development": 3,
-      "Technology and Cybersecurity": 3,
+      "Management Consulting": 3,
+      "IT and Cybersecurity": 3,
       "Financial and Performance Audits": 3
     }
   },
@@ -78,7 +78,7 @@
       "theme_client_quality": 0.0,
       "theme_innovation": 0.0,
       "theme_jurisdiction": 0.0,
-      "quantified_claims_per_100w": 12.67605633802817
+      "quantified_claims_per_100w": 8.108108108108109
     },
     {
       "comp_consulting": 0.0,
@@ -90,7 +90,7 @@
       "theme_client_quality": 0.0,
       "theme_innovation": 1.0,
       "theme_jurisdiction": 0.0,
-      "quantified_claims_per_100w": 8.51063829787234
+      "quantified_claims_per_100w": 8.433734939759036
     },
     {
       "comp_consulting": 0.0,
@@ -102,7 +102,7 @@
       "theme_client_quality": 1.0,
       "theme_innovation": 0.0,
       "theme_jurisdiction": 0.0,
-      "quantified_claims_per_100w": 6.896551724137931
+      "quantified_claims_per_100w": 7.216494845360825
     }
   ]
 }
